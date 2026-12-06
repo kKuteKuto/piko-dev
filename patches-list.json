@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file.",
-  "version": "3.12.0",
+  "version": "3.9.0",
   "patches": [
     {
       "name": "Add ability to copy media link",
@@ -1689,6 +1689,33 @@
       "description": "Replaces the default Twitter Blue with the user's Material You palette.",
       "default": false,
       "category": "Old patches",
+      "compatiblePackages": [
+        {
+          "packageName": "com.twitter.android",
+          "name": "Twitter",
+          "description": null,
+          "apkFileType": "APKM",
+          "appIconColor": "#000000",
+          "signatures": null,
+          "formFactor": "MOBILE",
+          "targets": [
+            {
+              "version": "12.19.1-release.0",
+              "versionCodes": null,
+              "isExperimental": false,
+              "minSdk": 28,
+              "description": null
+            }
+          ]
+        }
+      ],
+      "options": []
+    },
+    {
+      "name": "Empty explore page",
+      "description": "Explore page shows only the search bar (no trends, no Posts For You)",
+      "default": true,
+      "category": null,
       "compatiblePackages": [
         {
           "packageName": "com.twitter.android",
